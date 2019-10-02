@@ -14,3 +14,7 @@ Our stand ups occur every morning, for 10mins, and never for longer than 15mins.
 * Identify any blockers and and work to relieve them.
 * Identify any shifts in priorities (if necessary) and pivot team to work towards these changes.
 * Make sure all team members understand how they are contributing to the overall objectives of the project.
+
+## How to present
+
+Decide who will be driving the demo and who will be explaining. It is recommended that these are two separate roles. This is because when navigating through the demo, it can be easy 
