@@ -2,7 +2,7 @@
 
 > "A swift and focused stand up is the key to a team's effective collaboration."
 
-Stand ups should be short and concise - remember that a 15min from 4 developers' day is actually an hour to a client. A stand up should only include a quick summary of what you did the day before, what you'll be doing today, and anything that might be blocking you - it's a time to state, not analyse and discuss. 
+Stand ups should be short and concise - [remember that a 15min from 4 developers' day is actually an hour to a client](https://github.com/dwyl/process-handbook). A stand up should only include a quick summary of what you did the day before, what you'll be doing today, and anything that might be blocking you - it's a time to state, not analyse and discuss. 
 
 The stand up is not a time to ask specific questions about a feature or a fix. It's also not the time to discuss any change in priorities.
 
