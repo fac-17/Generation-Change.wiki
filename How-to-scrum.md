@@ -17,4 +17,8 @@ Our stand ups occur every morning, for 10mins, and never for longer than 15mins.
 
 ## How to present
 
-Decide who will be driving the demo and who will be explaining. It is recommended that these are two separate roles. This is because when navigating through the demo, it can be easy 
+Decide who will be driving the demo and who will be explaining. It is recommended that these are two separate roles. This is because when navigating through the demo, it can be easy to speed up the pace of the demo as you know the website well and will click through at a speed that suits you. The best way to avoid this is having someone else explain the website, and also practice your demo several times before actually showing it.
+
+Write a list of things you have learnt from previous presentations; things you are keen not to repeat, and others you think really work. Doing this will make sure your whole team are on the same page while presenting.
+
+Know the audience - appreciate that not everyone will be technical, and therefore won't appreciate the technical detail you go into. Make the presentation accessible to the whole audience. 
