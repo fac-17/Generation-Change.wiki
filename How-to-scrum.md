@@ -7,3 +7,10 @@ Stand ups should be short and concise - [remember that a 15min from 4 developers
 The stand up is not a time to ask specific questions about a feature or a fix. It's also not the time to discuss any change in priorities.
 
 Our stand ups occur every morning, for 10mins, and never for longer than 15mins. 
+
+## Scrum's role in the stand up
+
+* Make sure work is on track to be delivered within the allocated timeframe.
+* Identify any blockers and and work to relieve them.
+* Identify any shifts in priorities (if necessary) and pivot team to work towards these changes.
+* Make sure all team members understand how they are contributing to the overall objectives of the project.
