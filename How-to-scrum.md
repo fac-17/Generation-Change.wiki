@@ -22,3 +22,15 @@ Decide who will be driving the demo and who will be explaining. It is recommende
 Write a list of things you have learnt from previous presentations; things you are keen not to repeat, and others you think really work. Doing this will make sure your whole team are on the same page while presenting.
 
 Know the audience - appreciate that not everyone will be technical, and therefore won't appreciate the technical detail you go into. Make the presentation accessible to the whole audience. 
+
+Have a script ready - prepare and rehearse a script which details what you're going to cover during the presentation and the demo. This will make you feel calm, prepared and make sure you don't leave any important bits out!
+
+## Retrospective 
+
+This is held with the whole team present and should last between 10-30mins. Each team member should have the opportunity to discuss things they feel went well during this sprint and things that could have gone better.
+
+## Sprint Planning
+
+This is reviewing the backlog of work to be completed and outlining what work needs to be done, in line with the client's needs.  Although the sprint planning is done for the whole sprint in advance, due to the short amount of time we are spending on this project, the sprint priorities will be reviewed on a daily basis or every two days.
+
+It is important to remember that [the aim of sprint planning is to recognise the highest priority issues and how long it would take to complete them.](https://github.com/dwyl/process-handbook)
