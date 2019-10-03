@@ -37,7 +37,7 @@ Have a script ready - prepare and rehearse a script which details what you're go
 
 This is held with the whole team present and should last between 10-30mins. Each team member should have the opportunity to discuss things they feel went well during this sprint and things that could have gone better.
 
-## Sprint Planning
+## Sprint planning
 
 This is reviewing the backlog of work to be completed and outlining what work needs to be done, in line with the client's needs.  Although the sprint planning is done for the whole sprint in advance, due to the short amount of time we are spending on this project, the sprint priorities will be reviewed on a daily basis or every two days.
 
