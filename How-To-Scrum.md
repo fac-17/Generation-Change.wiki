@@ -1,3 +1,11 @@
+## What is scrum?
+
+Scrum is [a framework within which people can address complex adaptive problems, while productively and creatively delivering products of the highest possible value.](https://www.scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf#zoom=100)
+
+Scrum is lightweight, simple to understand and difficult to master.
+
+The essence of scrum is a small team of people, who work together is a highly flexible and adaptive manner.
+
 ## The stand up
 
 > "A swift and focused stand up is the key to a team's effective collaboration."
